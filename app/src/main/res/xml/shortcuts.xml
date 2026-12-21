@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="start_walk"
+        android:shortcutLongLabel="@string/shortcut_start_walk_long"
+        android:shortcutShortLabel="@string/shortcut_start_walk_short">
+        <intent
+            android:action="com.you.walkingtracker.action.SHORTCUT_START_WALK"
+            android:targetClass="com.you.walkingtracker.MainActivity"
+            android:targetPackage="com.you.walkingtracker" />
+    </shortcut>
+</shortcuts>

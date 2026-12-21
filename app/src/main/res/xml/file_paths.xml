@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="gpx_exports" path="gpx/" />
+    <cache-path name="diag_exports" path="diag/" />
+</paths>
