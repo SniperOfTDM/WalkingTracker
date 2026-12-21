@@ -7,6 +7,8 @@
 <p>
   <a href="https://github.com/SniperOfTDM/WalkingTracker/releases/latest"><strong>Download APK</strong></a>
   &nbsp;|&nbsp;
+  <a href="#screen-guide">Screen Guide</a>
+  &nbsp;|&nbsp;
   <a href="#features">Features</a>
   &nbsp;|&nbsp;
   <a href="#privacy">Privacy</a>
@@ -27,6 +29,9 @@
   <img src="https://img.shields.io/badge/Network-0%20Permissions-10B981?style=flat-square" alt="Offline, no INTERNET permission" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0 License" /></a>
 </p>
+
+<br />
+<img src="docs/screenshots/hero-showcase.png" alt="WalkingTracker Dark Clay UI: Settings, History, Today Dashboard, Weekly Stats, and Monthly Recap" width="100%" />
 
 </div>
 
@@ -95,9 +100,95 @@ java -Xmx8g -jar planetiler.jar \
 | **UI & Widgets** | [`AppNavigation.kt`](app/src/main/java/com/you/walkingtracker/ui/AppNavigation.kt), [`FloatingWalkOverlay.kt`](app/src/main/java/com/you/walkingtracker/tracking/FloatingWalkOverlay.kt), [`WalkingTrackerWidgetProvider.kt`](app/src/main/java/com/you/walkingtracker/widget/WalkingTrackerWidgetProvider.kt) | Jetpack Compose Clay screens, MapLibre views, floating Island/Bubble overlay, home widget, and Quick Settings tile |
 | **Background & Export** | [`Workers.kt`](app/src/main/java/com/you/walkingtracker/worker/Workers.kt), [`BackupManager.kt`](app/src/main/java/com/you/walkingtracker/util/BackupManager.kt), [`GpxExporter.kt`](app/src/main/java/com/you/walkingtracker/util/GpxExporter.kt) | WorkManager backfill/summary/health-check/backup workers, SAF JSON export/import, and GPX 1.1 export |
 
-## Screenshots
+## Screen Guide
 
-> Sample-data screenshots will be added in `docs/screenshots/` once captured with synthetic sample routes and non-personal coordinates (no real Home/School locations).
+Every screenshot below is captured directly from the app with no personal addresses or map coordinates exposed:
+
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="docs/screenshots/today.png" alt="Today Dashboard" width="170" />
+    </td>
+    <td valign="middle">
+      <p><strong>Today Dashboard</strong></p>
+      <ul>
+        <li>Live daily step progress ring, distance, and active time with one-tap <code>Start walk</code> and <code>Treadmill</code> buttons.</li>
+        <li>Rolling streak card with configurable minimum walk distance/step goal and 1 grace day per week.</li>
+        <li>Today's Breakdown grid for active calories, average speed, floors climbed, and daily walk count.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="docs/screenshots/history.png" alt="Walk History" width="170" />
+    </td>
+    <td valign="middle">
+      <p><strong>History &amp; Filters</strong></p>
+      <ul>
+        <li>Filter recorded walks by time range, activity mode (<code>Walk</code>, <code>Run</code>, <code>Treadmill</code>), custom tags (<code>#commute</code>, <code>#exercise</code>, <code>#errand</code>), and saved places.</li>
+        <li>Each card previews a simplified route sparkline alongside timestamp, distance, speed, and step count, plus optional tiny-walk filtering.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="docs/screenshots/stats.png" alt="Stats" width="170" />
+    </td>
+    <td valign="middle">
+      <p><strong>Stats &amp; Personal Bests</strong></p>
+      <ul>
+        <li>Switch across <code>Week</code>, <code>Month</code>, <code>Year</code>, and <code>All</code> time ranges and filter by Walk, Run, or Treadmill.</li>
+        <li>Interactive bar chart toggling between Distance and Steps, plus all-time Personal Bests for longest walk and fastest speed.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="docs/screenshots/report.png" alt="Weekly Report and Monthly Recap" width="170" />
+    </td>
+    <td valign="middle">
+      <p><strong>Weekly Report &amp; Monthly Recap</strong></p>
+      <ul>
+        <li>7-day distance, step, active streak, best pace, and tag breakdown with week-over-week comparison.</li>
+        <li>Offline Monthly Recap card with moving time, active calories, best streak, and one-tap <code>Save Monthly Recap Image</code>.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="docs/screenshots/settings.png" alt="Settings" width="170" />
+    </td>
+    <td valign="middle">
+      <p><strong>Settings &amp; Privacy</strong></p>
+      <ul>
+        <li>Dark-first theme mode (<code>Dark</code> / <code>Light</code> / <code>Auto</code>), accent glow toggle, and optional Material You system colors.</li>
+        <li><code>Biometric / Device PIN lock</code> and <code>Hide app preview in Recents</code> (<code>FLAG_SECURE</code>), plus step goal, weight, units, pace target, voice cues, and floating overlay controls.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="docs/screenshots/storage.png" alt="Data and Storage" width="170" />
+    </td>
+    <td valign="middle">
+      <p><strong>Offline Data &amp; Storage</strong></p>
+      <ul>
+        <li>Full breakdown of app-private storage: imported <code>map.pmtiles</code> (age and zoom range), optional <code>ways.sqlite</code>, Room database (Schema v9), and auto-pruned <code>.ndjson.gz</code> Flight Recorder logs.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="docs/screenshots/more.png" alt="More Hub" width="170" />
+    </td>
+    <td valign="middle">
+      <p><strong>More Hub</strong></p>
+      <ul>
+        <li>Quick access to Weekly Report &amp; Monthly Recap, Saved Places &amp; Auto-Triggers, Settings, Diagnostics &amp; Trigger Log, Data &amp; Storage, and the Xiaomi / HyperOS background setup guide.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## Build from Source
 
