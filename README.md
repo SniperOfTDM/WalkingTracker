@@ -5,6 +5,8 @@
 <p>An offline-first Android walking, running, and treadmill tracker with on-device PMTiles vector maps, sensor-fused GPS, and street-level exploration coverage.</p>
 
 <p>
+  <a href="https://github.com/SniperOfTDM/WalkingTracker/releases/latest"><strong>Download APK</strong></a>
+  &nbsp;|&nbsp;
   <a href="#features">Features</a>
   &nbsp;|&nbsp;
   <a href="#privacy">Privacy</a>
