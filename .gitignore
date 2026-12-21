@@ -1,0 +1,44 @@
+# Offline map & street-network binaries (generate locally; never commit)
+*.pmtiles
+*.pbf
+!app/src/main/assets/fonts/**/*.pbf
+*.mbtiles
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+map/*
+!map/.gitkeep
+data/sources/
+
+# Signing & local secrets
+*.jks
+*.keystore
+keystore*
+local.properties
+
+# Personal exports & backups
+*backup*.json
+*.gpx
+personal*
+
+# Gradle & build outputs
+build/
+app/build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# IDE & OS files
+.idea/
+*.iml
+.cxx/
+captures/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
