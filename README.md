@@ -110,6 +110,9 @@ cd WalkingTracker
 # Build debug APK
 ./gradlew assembleDebug
 
+# Build R8-minified, resource-shrunk release APKs (arm64-v8a, armeabi-v7a, universal)
+./gradlew assembleRelease
+
 # Run all 18 JVM unit test suites (no Android device required)
 ./gradlew testDebugUnitTest
 ```
