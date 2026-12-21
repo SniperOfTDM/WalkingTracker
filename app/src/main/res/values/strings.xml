@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WalkingTracker</string>
+    <string name="map_attribution">© OpenMapTiles © OpenStreetMap contributors</string>
+    <string name="qs_tile_label">Walk Tracker</string>
+    <string name="shortcut_start_walk_short">Start walk</string>
+    <string name="shortcut_start_walk_long">Start recording a walk</string>
+</resources>
